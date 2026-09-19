@@ -39,7 +39,7 @@ set followchars=alpha
 set followfallbackaction=filter
 set followlabelposition=outsidelefttop
 set follownewtabswitch
-set guifontsize=14
+set guifontsize=16
 set guifullscreennavbar=oninput
 set guifullscreentabbar=onupdate
 set guihidetimeout=5000
@@ -165,6 +165,8 @@ command! ghn <:open https://github.com/notifications>
 
 " Mappings
 
+imap jk <toNormalMode>
+
 " scrolling
 nmap d <scrollPageDownHalf>
 nmap u <scrollPageUpHalf>
@@ -176,6 +178,7 @@ nmap ge <toExploreMode><End>
 nmap gE <:tabnew><toExploreMode>
 nmap t <:tabnew><toExploreMode>
 map <C-t> <:tabnew><toExploreMode>
+map <C-A-t> <:tabnew><moveTabEnd><toExploreMode>
 imap <C-l> <toExploreMode>
 nmap <C-l> <toExploreMode>
 
